@@ -1,2 +1,48 @@
-# mam-biz-solutions
-Business guides, GST updates, tax information, company registration resources and compliance insights by MAM Biz Solutions, India.
+
+# MAM Biz Solutions
+
+**Business Registration | GST Services | Taxation | Corporate Compliance**
+
+Welcome to the official GitHub repository of MAM Biz Solutions.
+
+MAM Biz Solutions provides business registration, GST, taxation and corporate compliance services to startups, entrepreneurs, small businesses and established companies in India.
+
+## Our Services
+
+- Private Limited Company Registration
+- LLP Registration
+- One Person Company (OPC) Registration
+- GST Registration and GST Return Filing
+- Income Tax Return Filing
+- Trademark Registration
+- Shops and Establishment Registration
+- ROC Filing and Annual Compliance
+
+## Business Resources and Guides
+
+Explore our educational resources covering:
+
+- Company registration in India
+- GST rules and compliance
+- Income tax filing and documentation
+- Business legal registrations
+- Corporate compliance requirements
+- Startup and entrepreneurship guides
+
+## About Our Repository
+
+This repository shares informative business resources, educational guides and practical insights to help entrepreneurs and businesses understand their registration and compliance responsibilities.
+
+## Visit Our Website
+
+For more information about our services, visit:
+
+**https://mambizsolutions.com/**
+
+## Contact
+
+Connect with MAM Biz Solutions through our official website for business-related enquiries.
+
+---
+
+*Disclaimer: The information shared in this repository is for general educational purposes and should not be considered professional legal, tax or financial advice.*
