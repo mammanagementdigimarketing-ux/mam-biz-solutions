@@ -55,6 +55,3 @@ Explore our business guides, taxation resources, GST updates and corporate compl
 
 1. [What Should Companies Review During a Year-End Corporate Compliance Audit?](year-end-corporate-compliance-audit.md)
 
-## More Business Resources
-
-Visit [MAM Biz Solutions](https://mambizsolutions.com/) for business registration, GST services, taxation and corporate compliance support.
