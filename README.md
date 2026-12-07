@@ -45,4 +45,16 @@ Connect with MAM Biz Solutions through our official website for business-related
 
 ---
 
-*Disclaimer: The information shared in this repository is for general educational purposes and should not be considered professional legal, tax or financial advice.*
+*Disclaimer: The information shared in this repository is for general educational purposes and should not be considered professional legal, tax or financial advice.*                                                                                                             
+
+## Published Articles
+
+Explore our business guides, taxation resources, GST updates and corporate compliance articles.
+
+### Corporate Compliance
+
+1. [What Should Companies Review During a Year-End Corporate Compliance Audit?](year-end-corporate-compliance-audit.md)
+
+## More Business Resources
+
+Visit [MAM Biz Solutions](https://mambizsolutions.com/) for business registration, GST services, taxation and corporate compliance support.
