@@ -54,4 +54,5 @@ Explore our business guides, taxation resources, GST updates and corporate compl
 ### Corporate Compliance
 
 1. [What Should Companies Review During a Year-End Corporate Compliance Audit?](year-end-corporate-compliance-audit.md)
+2. Employer Responsibilities Under the Shops and Establishments Act: A Practical Guide (Business Registration.md)
 
