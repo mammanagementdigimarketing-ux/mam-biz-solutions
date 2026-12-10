@@ -56,7 +56,7 @@ Explore our business guides, taxation resources, GST updates and corporate compl
 1. [What Should Companies Review During a Year-End Corporate Compliance Audit?](year-end-corporate-compliance-audit.md)
 2. Employer Responsibilities Under the Shops and Establishments Act: A Practical Guide (https://github.com/mammanagementdigimarketing-ux/mam-biz-solutions/blob/47b69e06b37005e76d4b7fa5f4ecb8cc474739d7/Business%20Registration.md )
 3. How Can Businesses Manage GST Compliance During a Business Merger? (https://github.com/mammanagementdigimarketing-ux/mam-biz-solutions/blob/4ee8785f9f61d0725c05f641a2d6761e2af6fa2f/GST%20Compliance.md)
-4.( https://github.com/mammanagementdigimarketing-ux/mam-biz-solutions/blob/52a845abc3dbd7ba2c26f09d5f7e87cee3f287a3/section-8-company-registration-guide.md)
+4. section-8-company-registration-guide.md( https://github.com/mammanagementdigimarketing-ux/mam-biz-solutions/blob/52a845abc3dbd7ba2c26f09d5f7e87cee3f287a3/section-8-company-registration-guide.md)
 
 
 
