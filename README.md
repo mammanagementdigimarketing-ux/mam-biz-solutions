@@ -58,6 +58,7 @@ Explore our business guides, taxation resources, GST updates and corporate compl
 3. How Can Businesses Manage GST Compliance During a Business Merger? (https://github.com/mammanagementdigimarketing-ux/mam-biz-solutions/blob/4ee8785f9f61d0725c05f641a2d6761e2af6fa2f/GST%20Compliance.md)
 4. section-8-company-registration-guide.md( https://github.com/mammanagementdigimarketing-ux/mam-biz-solutions/blob/52a845abc3dbd7ba2c26f09d5f7e87cee3f287a3/section-8-company-registration-guide.md)
 5. foreign-income-and-foreign-tax-credit-indian-itr.md
+6. (gst-electronic-credit-ledger.md)
 
 
 
