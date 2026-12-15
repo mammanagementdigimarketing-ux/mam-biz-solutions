@@ -59,7 +59,7 @@ Explore our business guides, taxation resources, GST updates and corporate compl
 4. section-8-company-registration-guide.md( https://github.com/mammanagementdigimarketing-ux/mam-biz-solutions/blob/52a845abc3dbd7ba2c26f09d5f7e87cee3f287a3/section-8-company-registration-guide.md)
 5. foreign-income-and-foreign-tax-credit-indian-itr.md
 6. What Is a GST Credit Ledger and How Can Businesses Use It Effectively?(gst-electronic-credit-ledger.md)
-7.What Financial Documents Are Required Before Applying for a Business Loan? (https://github.com/mammanagementdigimarketing-ux/mam-biz-solutions/blob/2bebb3b15a494bd0cc131fc65f6a43ac949c5cf2/business-loan-financial-documentation-guide.md)
+7. What Financial Documents Are Required Before Applying for a Business Loan? (https://github.com/mammanagementdigimarketing-ux/mam-biz-solutions/blob/2bebb3b15a494bd0cc131fc65f6a43ac949c5cf2/business-loan-financial-documentation-guide.md)
 
 
 
