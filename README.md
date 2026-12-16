@@ -60,6 +60,7 @@ Explore our business guides, taxation resources, GST updates and corporate compl
 5. foreign-income-and-foreign-tax-credit-indian-itr.md
 6. What Is a GST Credit Ledger and How Can Businesses Use It Effectively?(gst-electronic-credit-ledger.md)
 7. What Financial Documents Are Required Before Applying for a Business Loan? (https://github.com/mammanagementdigimarketing-ux/mam-biz-solutions/blob/2bebb3b15a494bd0cc131fc65f6a43ac949c5cf2/business-loan-financial-documentation-guide.md)
+8. What Is a Private Placement of Shares and How Does the Process Work in India?(https://github.com/mammanagementdigimarketing-ux/mam-biz-solutions/blob/3b6861c66f8f3d7abf50dfad6a5beb3e585cd4e0/private-placement-of-shares-india.md)
 
 
 
