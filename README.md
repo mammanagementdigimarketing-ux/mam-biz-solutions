@@ -62,6 +62,7 @@ Explore our business guides, taxation resources, GST updates and corporate compl
 7. What Financial Documents Are Required Before Applying for a Business Loan? (https://github.com/mammanagementdigimarketing-ux/mam-biz-solutions/blob/2bebb3b15a494bd0cc131fc65f6a43ac949c5cf2/business-loan-financial-documentation-guide.md)
 8. What Is a Private Placement of Shares and How Does the Process Work in India?(https://github.com/mammanagementdigimarketing-ux/mam-biz-solutions/blob/3b6861c66f8f3d7abf50dfad6a5beb3e585cd4e0/private-placement-of-shares-india.md)
 9. How Can Entrepreneurs Set Up a Business in India With Multiple Co-Founders?(https://github.com/mammanagementdigimarketing-ux/mam-biz-solutions/blob/9be5c1f3ae01110d727f0b5d9a10c9fec0abacc4/business-setup-multiple-co-founders-india.md)
+10. How Can a Business Respond When Another Company Uses Its Brand Name Without Permission? (https://github.com/mammanagementdigimarketing-ux/mam-biz-solutions/blob/3eebfb3d6011fffea9aec749883826086f09c4a2/business-trademark-brand-protection-guide.md)
 
 
 
